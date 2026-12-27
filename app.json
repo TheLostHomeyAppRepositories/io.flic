@@ -4,11 +4,13 @@
   "brandColor": "#000000",
   "name": {
     "en": "Flic",
-    "es": "Flic"
+    "es": "Flic",
+    "pl": "Flic"
   },
   "description": {
     "en": "Control your smart home with a Flic button",
-    "es": "Controla tu hogar inteligente con un botón Flic"
+    "es": "Controla tu hogar inteligente con un botón Flic",
+    "pl": "Steruj inteligentnym domem za pomocą przycisku Flic"
   },
   "category": "tools",
   "version": "3.0.0",
@@ -23,6 +25,11 @@
       "Flic",
       "Flic 2",
       "Botón"
+    ],
+    "pl": [
+      "Flic",
+      "Flic 2",
+      "Przycisk"
     ]
   },
   "images": {
@@ -32,6 +39,13 @@
   "author": {
     "name": "Gerard Ricart",
     "email": "gerard.ricart@gmail.com"
+  },
+  "contributors": {
+    "translators": [
+      {
+        "name": "🇵🇱 Hubert Ryglowski"
+      }
+    ]
   },
   "bugs": {
     "url": "https://github.com/XattSPT/io.flic/issues"
@@ -49,19 +63,22 @@
       "type": "boolean",
       "title": {
         "en": "Click",
-        "es": "Click"
+        "es": "Click",
+        "pl": "Klik"
       },
       "uiComponent": "button",
       "insights": true,
       "insightsTitleTrue": {
         "en": "Clicked",
-        "es": "Click"
+        "es": "Click",
+        "pl": "Kliknięto"
       },
       "getable": false,
       "setable": true,
       "units": {
         "en": "",
-        "es": ""
+        "es": "",
+        "pl": ""
       },
       "uiQuickAction": true,
       "icon": "assets/icon.svg"
@@ -70,19 +87,22 @@
       "type": "boolean",
       "title": {
         "en": "Double Click",
-        "es": "Doble Click"
+        "es": "Doble Click",
+        "pl": "Podwójne Kliknięcie"
       },
       "uiComponent": "button",
       "insights": true,
       "insightsTitleTrue": {
         "en": "Clicked",
-        "es": "Click"
+        "es": "Click",
+        "pl": "Kliknięto"
       },
       "getable": false,
       "setable": true,
       "units": {
         "en": "",
-        "es": ""
+        "es": "",
+        "pl": ""
       },
       "uiQuickAction": true,
       "icon": "/assets/icon.svg"
@@ -91,19 +111,22 @@
       "type": "boolean",
       "title": {
         "en": "Hold Click",
-        "es": "Click Sostenido"
+        "es": "Click Sostenido",
+        "pl": "Przytrzymaj kliknięcie"
       },
       "uiComponent": "button",
       "insights": true,
       "insightsTitleTrue": {
         "en": "Clicked",
-        "es": "Click"
+        "es": "Click",
+        "pl": "Kliknięto"
       },
       "getable": false,
       "setable": true,
       "units": {
         "en": "",
-        "es": ""
+        "es": "",
+        "pl": ""
       },
       "uiQuickAction": true,
       "icon": "/assets/icon.svg"
@@ -114,7 +137,8 @@
       "id": "flic",
       "name": {
         "en": "Flic (using Flic Hub or Phone App)",
-        "es": "Flic (usando Flic Hub or Teléfono)"
+        "es": "Flic (usando Flic Hub or Teléfono)",
+        "pl": "Flic (z Flic Hub lub aplikacją mobilną)"
       },
       "images": {
         "small": "drivers/flic/assets/images/small.png",
@@ -170,7 +194,8 @@
           "type": "group",
           "label": {
             "en": "Funcion on Main UI",
-            "es": "Función en Pantalla Principal"
+            "es": "Función en Pantalla Principal",
+            "pl": "Funkcja ekranu głównego"
           },
           "children": [
             {
@@ -178,7 +203,8 @@
               "type": "dropdown",
               "label": {
                 "en": "Main UI Function:",
-                "es": "Función Pantalla Principal:"
+                "es": "Función Pantalla Principal:",
+                "pl": "Funkcja ekranu głównego:"
               },
               "value": "click",
               "values": [
@@ -186,28 +212,32 @@
                   "id": "none",
                   "label": {
                     "en": "None",
-                    "es": "Ninguna"
+                    "es": "Ninguna",
+                    "pl": "Brak"
                   }
                 },
                 {
                   "id": "click",
                   "label": {
                     "en": "Click",
-                    "es": "Click"
+                    "es": "Click",
+                    "pl": "Kliknięcie"
                   }
                 },
                 {
                   "id": "dclick",
                   "label": {
                     "en": "Double Click",
-                    "es": "Doble Click"
+                    "es": "Doble Click",
+                    "pl": "Podwójne kliknięcie"
                   }
                 },
                 {
                   "id": "hclick",
                   "label": {
                     "en": "Hold Click",
-                    "es": "Click Sostenido"
+                    "es": "Click Sostenido",
+                    "pl": "Przytrzymanie"
                   }
                 }
               ]
@@ -218,7 +248,8 @@
           "type": "group",
           "label": {
             "en": "URL's to COPY & PASTE on Flic App",
-            "es": "Direcciones URL para COPIAR y PEGAR en Flic App"
+            "es": "Direcciones URL para COPIAR y PEGAR en Flic App",
+            "pl": "Adresy URL do SKOPIOWANIA I WKLEJENIA w aplikacji Flic"
           },
           "children": [
             {
@@ -226,7 +257,8 @@
               "type": "text",
               "label": {
                 "en": "Click:",
-                "es": "Click:"
+                "es": "Click:",
+                "pl": "Klik:"
               },
               "value": "First Configure APP"
             },
@@ -235,7 +267,8 @@
               "type": "text",
               "label": {
                 "en": "Double Click:",
-                "es": "Doble Click:"
+                "es": "Doble Click:",
+                "pl": "Podwójne Kliknięcie"
               },
               "value": "First Configure APP"
             },
@@ -244,7 +277,8 @@
               "type": "text",
               "label": {
                 "en": "Hold Click:",
-                "es": "Click Sostenido:"
+                "es": "Click Sostenido:",
+                "pl": "Przytrzymaj kliknięcie"
               },
               "value": "First Configure APP"
             }
@@ -254,7 +288,8 @@
           "type": "group",
           "label": {
             "en": "Enable / Disable Buttons and Triggers",
-            "es": "Activa/Desactiva Botones y Triggers"
+            "es": "Activa/Desactiva Botones y Triggers",
+            "pl": "Aktywuj/Dezaktywuj przyciski i wyzwalacze"
           },
           "children": [
             {
@@ -262,7 +297,8 @@
               "type": "checkbox",
               "label": {
                 "en": "Click Enabled:",
-                "es": "Click Activado:"
+                "es": "Click Activado:",
+                "pl": "Kliknięcie włączone:"
               },
               "value": true
             },
@@ -271,7 +307,8 @@
               "type": "checkbox",
               "label": {
                 "en": "Double Click Enabled:",
-                "es": "Doble Click Activado:"
+                "es": "Doble Click Activado:",
+                "pl": "Podwójne kliknięcie włączone:"
               },
               "value": true
             },
@@ -280,7 +317,8 @@
               "type": "checkbox",
               "label": {
                 "en": "Hold Click Enabled:",
-                "es": "Click Sostenido Activado:"
+                "es": "Click Sostenido Activado:",
+                "pl": "Przytrzymanie włączone:"
               },
               "value": true
             }
@@ -290,7 +328,8 @@
           "type": "group",
           "label": {
             "en": "Button Name on Flic App",
-            "es": "Nombre del Botón en Flic App"
+            "es": "Nombre del Botón en Flic App",
+            "pl": "Nazwa przycisku w aplikacji Flic"
           },
           "children": [
             {
@@ -298,7 +337,8 @@
               "type": "text",
               "label": {
                 "en": "Name:",
-                "es": "Nombre:"
+                "es": "Nombre:",
+                "pl": "Nazwa:"
               },
               "value": "Pending"
             }
@@ -312,7 +352,8 @@
       {
         "title": {
           "en": "Click",
-          "es": "Click"
+          "es": "Click",
+          "pl": "Kliknięcie"
         },
         "args": [
           {
@@ -326,7 +367,8 @@
       {
         "title": {
           "en": "Double Click",
-          "es": "Doble Click"
+          "es": "Doble Click",
+          "pl": "Podwójne kliknięcie"
         },
         "args": [
           {
@@ -340,7 +382,8 @@
       {
         "title": {
           "en": "Hold Click",
-          "es": "Click Sostenido"
+          "es": "Click Sostenido",
+          "pl": "Przytrzymanie"
         },
         "args": [
           {

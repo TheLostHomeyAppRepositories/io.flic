@@ -3,9 +3,12 @@
     "en": "First Public Test"
   },
   "2.0.0": {
-    "en": "Updated to SKD V3"
+    "en": "Updated to SDK V3"
   },
   "2.0.1": {
     "en": "Bugfix on adding devices"
+  },
+  "3.0.0": {
+    "en": "Updated to Homey SDK 3, improved webhook handling, and added Polish localization"
   }
 }

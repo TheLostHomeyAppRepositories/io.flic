@@ -1,16 +1,3 @@
-Flic for Homey
+Connect Flic buttons to Homey using the Flic phone app or Flic Hub.
 
-Introduction
-This app connects Flic buttons to Homey.
-
-The app uses Homey webhooks and Flic configurations from the Flic phone app or Flic Hub.
-
-Usage
-1. Install the app.
-2. Add one or more devices to Homey.
-3. Copy the HTTP routes from the device settings into the Flic app.
-
-Todo:
- - Connect Flic's from RPi3 or similar
- - BLE direct connection Homey - Flic Button (on evaluation)
- - Connect to FlicHub API (when available)
+Add a Flic device to Homey, then copy the HTTP routes shown in its device settings into the Flic app to send button presses to Homey.

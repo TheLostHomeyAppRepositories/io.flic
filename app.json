@@ -8,9 +8,9 @@
     "pl": "Flic"
   },
   "description": {
-    "en": "Control your smart home with a Flic button",
-    "es": "Controla tu hogar inteligente con un botón Flic",
-    "pl": "Steruj inteligentnym domem za pomocą przycisku Flic"
+    "en": "Make every press part of a smarter home",
+    "es": "Haz que cada pulsación haga tu hogar más inteligente",
+    "pl": "Jedno naciśnięcie, inteligentniejszy dom"
   },
   "category": "tools",
   "version": "3.0.0",
@@ -137,7 +137,7 @@
       "id": "flic",
       "name": {
         "en": "Flic (using Flic Hub or Phone App)",
-        "es": "Flic (usando Flic Hub or Teléfono)",
+        "es": "Flic (usando Flic Hub o la app del teléfono)",
         "pl": "Flic (z Flic Hub lub aplikacją mobilną)"
       },
       "images": {
@@ -193,17 +193,17 @@
         {
           "type": "group",
           "label": {
-            "en": "Funcion on Main UI",
-            "es": "Función en Pantalla Principal",
-            "pl": "Funkcja ekranu głównego"
+            "en": "Main UI Action",
+            "es": "Acción en la pantalla principal",
+            "pl": "Działanie na ekranie głównym"
           },
           "children": [
             {
               "id": "uiselection",
               "type": "dropdown",
               "label": {
-                "en": "Main UI Function:",
-                "es": "Función Pantalla Principal:",
+                "en": "Main UI Action:",
+                "es": "Acción en la pantalla principal:",
                 "pl": "Funkcja ekranu głównego:"
               },
               "value": "click",
@@ -268,7 +268,7 @@
               "label": {
                 "en": "Double Click:",
                 "es": "Doble Click:",
-                "pl": "Podwójne Kliknięcie"
+                "pl": "Podwójne kliknięcie"
               },
               "value": "First Configure APP"
             },

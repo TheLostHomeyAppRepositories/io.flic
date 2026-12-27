@@ -1,6 +1,6 @@
 {
-  "name": "homeyflic",
-  "version": "1.0.0",
+  "name": "io-flic",
+  "version": "3.0.0",
   "description": "Flic for Homey",
   "main": "app.js",
   "directories": {
@@ -8,9 +8,6 @@
   },
   "dependencies": {},
   "devDependencies": {},
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/XattSPT/io.flic.git"

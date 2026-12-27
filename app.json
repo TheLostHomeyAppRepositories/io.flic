@@ -7,13 +7,11 @@
     "es": "Flic"
   },
   "description": {
-    "en": "Control anything with a push",
-    "es": "Controla cualquier cosa con un botón"
+    "en": "Control your smart home with a Flic button",
+    "es": "Controla tu hogar inteligente con un botón Flic"
   },
-  "category": [
-    "tools"
-  ],
-  "version": "2.0.1",
+  "category": "tools",
+  "version": "3.0.0",
   "compatibility": ">=5.0.0",
   "tags": {
     "en": [
@@ -148,6 +146,12 @@
           "id": "list_my_devices",
           "template": "list_devices",
           "navigation": {
+            "next": "icon"
+          }
+        },
+        {
+          "id": "icon",
+          "navigation": {
             "next": "add_my_devices"
           }
         },
@@ -162,6 +166,54 @@
         ]
       },
       "settings": [
+        {
+          "type": "group",
+          "label": {
+            "en": "Funcion on Main UI",
+            "es": "Función en Pantalla Principal"
+          },
+          "children": [
+            {
+              "id": "uiselection",
+              "type": "dropdown",
+              "label": {
+                "en": "Main UI Function:",
+                "es": "Función Pantalla Principal:"
+              },
+              "value": "click",
+              "values": [
+                {
+                  "id": "none",
+                  "label": {
+                    "en": "None",
+                    "es": "Ninguna"
+                  }
+                },
+                {
+                  "id": "click",
+                  "label": {
+                    "en": "Click",
+                    "es": "Click"
+                  }
+                },
+                {
+                  "id": "dclick",
+                  "label": {
+                    "en": "Double Click",
+                    "es": "Doble Click"
+                  }
+                },
+                {
+                  "id": "hclick",
+                  "label": {
+                    "en": "Hold Click",
+                    "es": "Click Sostenido"
+                  }
+                }
+              ]
+            }
+          ]
+        },
         {
           "type": "group",
           "label": {

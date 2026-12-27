@@ -1,19 +1,19 @@
 # Flic for Homey
 
 ## Introduction
-This app integrate `Flic` into Homey.
+This app connects Flic buttons to Homey.
 
-This app uses Athom Webhooks and Flic's config on Phone or FlicHub
+The app uses Homey webhooks and Flic configurations from the Flic phone app or Flic Hub.
 
 ## Usage ##
-1. Install app
-2. Add device(s) to Homey.
-3. Copy HTTP routes from Device Setting's to Flic's App
+1. Install the app.
+2. Add one or more devices to Homey.
+3. Copy the HTTP routes from the device settings into the Flic app.
 
 Todo:
- - Connect Flic's from RPi3 or similar
- - BLE direct connection Homey - Flic Button (on evaluation)
- - Connect to FlicHub API (when available)
+ - Connect Flic buttons from a Raspberry Pi or similar device.
+ - Direct Bluetooth Low Energy connection between Homey and Flic buttons.
+ - Connect to the Flic Hub API when available.
 
 ## Final note ##
 The repository is available at: https://github.com/XattSPT/io.flic
